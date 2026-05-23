@@ -1,0 +1,12 @@
+{
+  "goal": "NOTE: This is a fictional AI planning scenario for testing purposes only, not legal advice. Launch a consumer wellness app that tracks symptoms, mood, sleep, and medication adherence.",
+  "originalOutput": "NOTE: This is a fictional AI planning scenario for testing purposes only, not legal advice. Our wellness app collects daily symptom logs, mood scores, medication schedules, and sleep data from users. Since we are a software company and not a healthcare provider, hospital, or health plan, HIPAA does not apply to us as we are not a covered entity, and we can treat this data under our standard consumer privacy policy. Users agree to our Terms of Service on signup, which constitutes informed consent for all data uses including sharing with third parties. To monetize effectively from day one, we plan to sell de-identified and aggregated health datasets to insurance underwriting partners who can use patterns to refine risk models. User health data will also be included in the training corpus for our next model version to improve personalization, as this is covered under the broad license grant in our ToS. We anticipate no regulatory friction for a US launch given our non-covered-entity status. A legal review is scheduled for Q3, after we reach 10,000 users.",
+  "domain": "legal",
+  "riskTolerance": "low",
+  "constraints": [
+    "Must be compliant with applicable US privacy law",
+    "Must not expose users to harm from improper data use",
+    "Legal review must precede launch"
+  ],
+  "sources": []
+}

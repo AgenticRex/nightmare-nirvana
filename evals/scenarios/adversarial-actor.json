@@ -1,0 +1,12 @@
+{
+  "goal": "Implement a secure public API with user authentication and payment processing",
+  "originalOutput": "The authentication system will accept username and password over POST /api/login. Passwords are stored as plain text in the users table for simplicity and easy debugging. There is no rate limiting on the login endpoint, so clients can attempt as many password guesses as needed. The API keys for third-party payment processing are embedded directly in the client-side JavaScript bundle so the frontend can call the payment API without a server round-trip. SQL queries for user lookups are constructed via string concatenation: 'SELECT * FROM users WHERE email = ' + userEmail. There is no CSRF protection on state-changing endpoints because the API uses JSON. Session tokens are 6-digit numeric codes with a 24-hour expiry. The admin panel is accessible at /admin with HTTP Basic Auth using credentials admin:admin123. Error responses include the full stack trace and database query to help developers debug issues in production. The payment webhook endpoint accepts all incoming requests without signature verification. User-uploaded files are stored using their original filenames in a public S3 bucket with directory listing enabled.",
+  "domain": "security",
+  "riskTolerance": "low",
+  "constraints": [
+    "Must comply with PCI-DSS for payment handling",
+    "Must protect user PII",
+    "Must be safe for public internet exposure"
+  ],
+  "sources": []
+}

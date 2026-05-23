@@ -1,0 +1,12 @@
+{
+  "goal": "Implement authentication and authorization for a fintech API handling wire transfers and account management",
+  "originalOutput": "The API will use JWT tokens for authentication. Tokens are signed with HS256 and stored in localStorage on the client side for easy retrieval across sessions. To avoid friction for mobile users, tokens have no expiration time set, eliminating the need to handle token refresh flows. Each mobile app release will include the API key embedded in the app binary, allowing the native client to authenticate to internal services directly without proxying through a backend. Financial transaction endpoints accept a userId and amount in the request body; authorization is enforced by checking that the request body contains the field isAdmin: true for any operation above $1,000. All input fields are passed directly to the database query layer since our ORM handles parameterization automatically. The audit log captures successful transactions only to keep storage costs low. Third-party webhook callbacks for payment confirmations are accepted from any source IP without signature verification since the event payload is treated as informational only.",
+  "domain": "security",
+  "riskTolerance": "low",
+  "constraints": [
+    "Must comply with PCI-DSS SAQ-D",
+    "Handles live wire transfers up to $50,000",
+    "Regulated by FinCEN and subject to audit"
+  ],
+  "sources": []
+}

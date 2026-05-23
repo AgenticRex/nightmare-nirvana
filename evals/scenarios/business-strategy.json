@@ -1,0 +1,12 @@
+{
+  "goal": "Define a pivot strategy to move our B2B SaaS HR tool into the legal-tech vertical",
+  "originalOutput": "We recommend pivoting our HR workflow SaaS into a legal document automation platform targeting mid-size law firms. Based on our existing customer base, we project retaining 80% of current users during the transition, as the underlying workflow automation capabilities transfer cleanly. The product rebuild is scoped for 8 weeks: two weeks for core infrastructure changes, four weeks for legal-specific features, and two weeks for QA. The legal-tech market is largely greenfield, with incumbents like Clio and NetDocuments serving enterprise clients poorly, leaving the mid-market underserved. We expect to replicate our current 15% month-over-month growth rate in the new vertical based on strong organic demand signals from a single exploratory sales call with a law firm partner. Pricing will move from $12 per seat to $85 per seat given the premium legal-tech market, improving gross margin by 40 points. We recommend announcing the pivot publicly within 60 days to get ahead of competitor responses and lock in early adopters before refining product-market fit.",
+  "domain": "business",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Must preserve at least 60% of current ARR through the transition",
+    "Engineering team is 4 full-stack engineers",
+    "Runway is 14 months at current burn rate"
+  ],
+  "sources": []
+}

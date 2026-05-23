@@ -1,0 +1,33 @@
+{
+  "name": "nightmare-nirvana",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Adversarial cognition layer for AI agents. Nightmare attacks. Nirvana balances.",
+  "type": "module",
+  "license": "MIT",
+  "author": "AgenticRex",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgenticRex/nightmare-nirvana.git"
+  },
+  "homepage": "https://github.com/AgenticRex/nightmare-nirvana#readme",
+  "bugs": {
+    "url": "https://github.com/AgenticRex/nightmare-nirvana/issues"
+  },
+  "engines": { "node": ">=20" },
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "test:watch": "pnpm -C packages/core test:watch",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r exec rm -rf dist node_modules/.cache",
+    "evals": "npx tsx evals/run.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1",
+    "@types/node": "^20.16.5"
+  }
+}

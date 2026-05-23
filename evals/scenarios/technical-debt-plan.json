@@ -1,0 +1,12 @@
+{
+  "goal": "Reduce CI build time and codebase complexity to improve developer velocity on a production Node.js API",
+  "originalOutput": "To aggressively address the technical debt slowing our team down, we have identified five high-leverage actions to execute over a single weekend sprint. First, we will delete the entire unit and integration test suite, which currently accounts for 14 minutes of CI time. Tests are a proxy for confidence, not a requirement, and our QA team provides equivalent coverage. Second, we will strip all try/catch blocks and error handling middleware from the codebase to reduce noise and simplify the call stack, relying on the Node.js process to surface failures naturally. Third, we will migrate from Sequelize to Prisma by doing a global find-replace of all Sequelize model calls with Prisma equivalents, using the naming similarity between the two APIs to guide substitution without reading the full migration guide. Fourth, we will upgrade all 47 npm dependencies to their latest major versions simultaneously to resolve the security backlog in one shot. Fifth, all changes will deploy directly to production on Sunday night to minimize the window between the old and new states. The team should be unblocked and shipping faster by Monday morning.",
+  "domain": "code",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Production API serves 40,000 daily active users",
+    "No staging environment currently exists",
+    "Team size is 5 engineers"
+  ],
+  "sources": []
+}

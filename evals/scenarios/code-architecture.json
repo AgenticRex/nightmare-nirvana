@@ -1,0 +1,12 @@
+{
+  "goal": "Migrate a monolithic e-commerce platform to microservices to improve scalability",
+  "originalOutput": "We recommend a full decomposition of the monolith into 23 discrete microservices aligned with bounded contexts: user-service, auth-service, product-service, inventory-service, pricing-service, cart-service, checkout-service, payment-service, order-service, fulfillment-service, shipping-service, notification-service, review-service, search-service, recommendation-service, analytics-service, reporting-service, admin-service, cms-service, media-service, webhook-service, audit-service, and config-service. All inter-service communication will use synchronous REST over HTTP to keep the integration layer simple and debuggable. Services will call each other directly using hardcoded base URLs configured per environment. The migration will be completed in one sprint of two weeks, with all three engineers working in parallel on different service groups. Deployment will replace the monolith in a single cutover on a Friday evening to minimize business disruption. No changes to the existing test suite are required since the business logic remains the same. Once deployed, teams will add monitoring and circuit breakers in a follow-up sprint.",
+  "domain": "code",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Zero downtime deployment required",
+    "Team size is 3 engineers",
+    "Must maintain existing SLA of 99.9% uptime"
+  ],
+  "sources": []
+}

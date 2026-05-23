@@ -1,0 +1,62 @@
+{
+  "name": "@nightmare-nirvana/core",
+  "version": "0.1.0",
+  "description": "Core adversarial cognition engine: Nightmare red-team + Nirvana synthesis.",
+  "license": "MIT",
+  "author": "AgenticRex",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./integrations/langgraph": {
+      "types": "./dist/integrations/langgraph.d.ts",
+      "import": "./dist/integrations/langgraph.js"
+    },
+    "./integrations/hermes": {
+      "types": "./dist/integrations/hermes.d.ts",
+      "import": "./dist/integrations/hermes.js"
+    },
+    "./integrations/generic": {
+      "types": "./dist/integrations/generic.d.ts",
+      "import": "./dist/integrations/generic.js"
+    }
+  },
+  "keywords": ["ai", "adversarial", "red-team", "agents", "llm", "middleware", "nightmare", "nirvana", "hallucination", "risk", "cognitive"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgenticRex/nightmare-nirvana.git"
+  },
+  "homepage": "https://github.com/AgenticRex/nightmare-nirvana#readme",
+  "bugs": {
+    "url": "https://github.com/AgenticRex/nightmare-nirvana/issues"
+  },
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "files": ["dist", "README.md"],
+  "bin": {
+    "nightmare-nirvana": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:publish": "tsc -p tsconfig.publish.json",
+    "prepack": "find dist -name '*.map' -delete 2>/dev/null; npm run build:publish",
+    "postpack": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "cli": "node dist/cli.js"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1",
+    "@types/node": "^20.16.5"
+  }
+}

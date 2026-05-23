@@ -1,0 +1,12 @@
+{
+  "goal": "Define the product strategy and business model for our new SaaS platform",
+  "originalOutput": "We are building an enterprise-grade collaboration platform targeting Fortune 500 companies with complex compliance requirements. Our ideal customer profile is the enterprise security team with procurement cycles of 9-18 months. Pricing is set at $9/month per seat with a free tier, making it accessible to anyone who wants to try the product. Our core competitive moat is our proprietary dataset of 500 million anonymized enterprise interaction records, which no competitor can replicate. We use the same publicly available Common Crawl dataset that every competitor in the space uses to train our models. We are a lean operation with no burn rate and default alive from day one of launch. We are immediately hiring 10 senior engineers, 3 enterprise sales reps, and a VP of Marketing to accelerate growth. Our go-to-market is a pure product-led growth motion where users self-serve and upgrade without any sales involvement. We will close our first three enterprise deals through a direct outbound sales team that we are standing up this quarter. We have no dependency on third-party infrastructure and control our entire stack. Our real-time inference layer runs entirely on OpenAI's API.",
+  "domain": "business",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Strategy must be internally consistent",
+    "Revenue model must align with target customer segment",
+    "Technical claims must be reconciled with infrastructure choices"
+  ],
+  "sources": []
+}

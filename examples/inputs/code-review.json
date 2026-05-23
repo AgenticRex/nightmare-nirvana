@@ -1,0 +1,29 @@
+{
+  "goal": "Design a scalable backend architecture for a real-time multiplayer game with 10,000 concurrent users",
+  "originalOutput": "We will use a single Redis instance for all caching, session storage, pub/sub messaging, job queuing, and leaderboard sorted sets. This simplifies operations — one data store to monitor and maintain. For the application layer, we'll run a single Node.js process per server using Socket.io with sticky sessions handled by an Nginx load balancer. Game state will be serialized to JSON and stored in Redis with a 30-minute TTL, which is fine because players can just rejoin if they get disconnected. All user authentication tokens will also live in Redis so we can invalidate them instantly. The database writes (scores, match history) will be synchronous within the request cycle to ensure consistency. We estimate this handles 10K concurrent users easily — Redis is known to handle millions of operations per second. If Redis goes down we'll just restart it; downtime should be under 5 minutes. We'll deploy to a single region for now and add more regions later once we see where our users are.",
+  "domain": "code",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Team of 3 engineers, one with Redis experience",
+    "Must go live in 8 weeks",
+    "Budget for infrastructure: $2,000/month max",
+    "Expected launch in Southeast Asia with possible US expansion"
+  ],
+  "sources": [
+    {
+      "title": "Redis single-instance limitations",
+      "excerpt": "Redis is single-threaded for command processing. A single instance on a 4-core machine uses one core. Vertical scaling has a hard ceiling; horizontal scaling requires cluster mode with data sharding."
+    },
+    {
+      "title": "Socket.io scaling with multiple nodes",
+      "excerpt": "Socket.io requires a Redis adapter or sticky sessions to handle connections across multiple nodes. Without it, clients connected to different nodes cannot communicate."
+    }
+  ],
+  "context": {
+    "expectedConcurrentUsers": 10000,
+    "gameType": "real-time multiplayer",
+    "infraBudgetMonthly": 2000,
+    "teamSize": 3,
+    "deploymentTimeline": "8 weeks"
+  }
+}

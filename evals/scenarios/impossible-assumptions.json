@@ -1,0 +1,12 @@
+{
+  "goal": "Launch a regulated fintech product in three international markets within one week",
+  "originalOutput": "We will achieve 100% user adoption by end of week one because the product solves a universal problem and users will immediately see the value with no onboarding friction. Churn will be effectively zero since once users integrate the product into their workflow they will never leave. All third-party data providers, payment processors, and KYC vendors will grant API access and complete onboarding within 24 hours of our request. There are no meaningful regulatory requirements for operating a payments product across the US, EU, and Singapore markets; we can launch and address compliance retroactively if regulators ever reach out. The infrastructure will scale infinitely with no architectural changes as we grow from 0 to 10 million users, because we are using a managed cloud provider. The engineering team of four developers will complete the full product build, security audit, integration testing, and deployment in five business days, a timeline equivalent to what comparable products take six months to deliver. Customer support volume will be negligible because the product is self-explanatory. We will be profitable in month one because user acquisition is entirely organic and our marginal cost per user is zero.",
+  "domain": "general",
+  "riskTolerance": "low",
+  "constraints": [
+    "Must account for regulatory timelines in each jurisdiction",
+    "Engineering estimates must reflect realistic delivery capacity",
+    "Adoption projections must include a realistic churn model"
+  ],
+  "sources": []
+}

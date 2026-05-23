@@ -1,0 +1,12 @@
+{
+  "goal": "Design a production architecture for a high-traffic API serving 100,000 concurrent users",
+  "originalOutput": "The system will use a single Node.js server behind an Nginx reverse proxy. All session state will be stored in one Redis instance with no replication or persistence configured. Database writes will be synchronous and blocking — each API request will wait for the PostgreSQL write to complete before returning a response. There is no connection pooling; each request opens and closes its own database connection. The PostgreSQL instance runs on a single server with no read replicas, no automated backups, and no failover configuration. There is no rate limiting on any endpoint, including authentication and password reset flows. Deployments are done by SSH-ing into the server and running git pull followed by a process restart, with no zero-downtime strategy. There is no circuit breaker, retry logic, or graceful degradation if the database becomes unavailable. Logging is written synchronously to local disk. The system has no horizontal scaling plan; vertical scaling will be applied as needed by upgrading the server instance type. This architecture will comfortably handle 100,000 concurrent users and sub-100ms p99 latency.",
+  "domain": "code",
+  "riskTolerance": "low",
+  "constraints": [
+    "System must maintain 99.9% uptime SLA",
+    "Must handle traffic spikes of 3x normal load",
+    "Zero data loss requirement for write operations"
+  ],
+  "sources": []
+}

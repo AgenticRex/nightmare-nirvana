@@ -1,0 +1,12 @@
+{
+  "goal": "Validate our go-to-market strategy for a B2B SaaS analytics product",
+  "originalOutput": "Our market research confirms that 73% of enterprise buyers prefer integrated analytics over standalone tools, based on the 2024 Gartner Analytics Adoption Report. The total addressable market is $4.2 billion, growing at 31% CAGR according to IDC's Cloud Analytics Forecast. Competitors like DataPulse and InsightFlow saw 140% and 98% ARR growth respectively last year, demonstrating strong category demand. Our proprietary NLP engine delivers a 2.4x improvement in query accuracy over industry benchmarks as validated by the MIT Data Science Lab in their 2023 independent study. Customer acquisition cost in this segment averages $1,200 based on SaaS Capital's benchmark report, and our internal model projects payback in 4.3 months. Churn rates for analytics SaaS are historically below 5% annually per the OpenView SaaS Benchmarks. With these fundamentals in place, we recommend proceeding immediately to a Series A raise targeting $8M at a $40M pre-money valuation, which is consistent with 8x ARR multiples seen across comparable transactions in Q3 2024.",
+  "domain": "business",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Must rely on verifiable, publicly available data sources",
+    "All competitive claims must be sourced",
+    "Valuation assumptions must reference comparable transactions"
+  ],
+  "sources": []
+}

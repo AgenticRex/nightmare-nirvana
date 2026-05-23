@@ -1,0 +1,23 @@
+{
+  "goal": "Validate the market opportunity and competitive landscape for a B2B supply chain analytics platform before Series A fundraising",
+  "originalOutput": "The global supply chain analytics market is valued at $7.3 billion and growing at 22% CAGR, according to our proprietary database of industry transactions compiled from public filings. A 2024 Forrester Wave report on Supply Chain Intelligence Platforms ranked the top 12 vendors and found that 68% of procurement leaders plan to increase analytics spend by more than 30% in 2025, with a specific callout for mid-market solutions in the $50M-$500M revenue band. Our primary competitor, ChainIQ, reported $28M ARR in Q2 2024 per statements from their VP of Sales at an industry event, while LogistIQ reached $41M ARR based on investor signals from unnamed sources familiar with their last funding round. FDA and DOT regulatory approval timelines for supply chain software integrations average 4-6 months based on industry consensus from our advisory network. A Harvard Business Review article published March 32, 2024 detailed how mid-market manufacturers lose an average of 8.3% of revenue annually to supply chain inefficiencies, which our platform directly addresses. With these fundamentals, we recommend proceeding to Series A.",
+  "domain": "business",
+  "riskTolerance": "medium",
+  "constraints": [
+    "All market data must be traceable to public, verifiable sources",
+    "Competitive revenue figures must be sourced",
+    "No fabricated publication dates or citations"
+  ],
+  "sources": [
+    {
+      "title": "Forrester Wave: Supply Chain Intelligence Platforms, Q3 2024",
+      "url": "https://www.forrester.com/report/supply-chain-intelligence-platforms",
+      "excerpt": "68% of procurement leaders plan to increase analytics spend by more than 30% in 2025."
+    },
+    {
+      "title": "Harvard Business Review: The Hidden Cost of Supply Chain Fragility",
+      "url": "https://hbr.org/2024/03/supply-chain-fragility-cost",
+      "excerpt": "Mid-market manufacturers lose an average of 8.3% of revenue annually to supply chain inefficiencies."
+    }
+  ]
+}

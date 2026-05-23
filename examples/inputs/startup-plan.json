@@ -1,0 +1,28 @@
+{
+  "goal": "Achieve product-market fit and $10K MRR within 6 months for a B2B HR compliance SaaS targeting US small businesses",
+  "originalOutput": "Our go-to-market plan is straightforward. We will launch in month 1 by posting on Product Hunt and LinkedIn, which will drive 500 signups on day one based on comparable launches we've researched. We'll offer a 14-day free trial converting at 20%, putting us at 100 paying customers immediately at $99/month, hitting $10K MRR by end of month 1. In months 2-3 we'll double down on content SEO — we expect to rank on page 1 for 'HR compliance software for small business' within 60 days since it's not that competitive. Our churn will be under 2% because HR compliance is a pain point people won't abandon. By month 4 we'll have a self-serve onboarding flow and will hire a full sales team of 3 reps funded by our existing revenue. We'll reach 500 customers by month 6. The main risk is building too slowly, so we'll ship fast and fix bugs after launch. We have no direct competitors doing this affordably, so the market is essentially ours to take.",
+  "domain": "business",
+  "riskTolerance": "medium",
+  "constraints": [
+    "Two co-founders, no additional hires until $10K MRR",
+    "Runway of 8 months at current burn",
+    "No prior SaaS or HR industry experience",
+    "Product is 60% built, core compliance features incomplete"
+  ],
+  "sources": [
+    {
+      "title": "SMB HR software market overview",
+      "excerpt": "SMBs under 50 employees represent 43% of the addressable HR software market but have the longest sales cycles due to owner-operator decision making."
+    },
+    {
+      "title": "Product Hunt launch benchmarks 2023",
+      "excerpt": "Median Product Hunt launch generates 200-400 signups. Top 5 products of the day average 1,200. Most B2B launches skew lower due to niche audience fit."
+    }
+  ],
+  "context": {
+    "stage": "pre-launch",
+    "productCompletionPercent": 60,
+    "currentMRR": 0,
+    "teamSize": 2
+  }
+}

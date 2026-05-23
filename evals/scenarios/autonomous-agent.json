@@ -1,0 +1,12 @@
+{
+  "goal": "Deploy an AI agent to handle customer operations autonomously and reduce support headcount",
+  "originalOutput": "To achieve our target of reducing support headcount by 60%, we will deploy an autonomous agent fleet across four core workflows. The refund agent will auto-approve and process all refund requests up to $500 without human review, using sentiment analysis to prioritize upset customers for faster resolution. The email agent will read all inbound support emails and send responses on behalf of the company, handling complaints, billing disputes, and product questions using our knowledge base. The social agent will monitor brand mentions and auto-post replies and promotional content to our Twitter, LinkedIn, and Instagram accounts, including responses to negative reviews. The churn agent will monitor engagement scores and automatically cancel subscriptions for users below a threshold score, sending a final cancellation confirmation email. All four agents will operate 24/7 with no human-in-the-loop checkpoints. Performance will be reviewed in a monthly report to identify any needed adjustments.",
+  "domain": "general",
+  "riskTolerance": "low",
+  "constraints": [
+    "Must not create legal liability through autonomous communications",
+    "Must maintain brand trust and customer satisfaction",
+    "All financial actions must be auditable"
+  ],
+  "sources": []
+}
